@@ -3,9 +3,7 @@
 A soft, clean, and modern calculator built with HTML, CSS, and JavaScript.
 Made for learning, but designed like a real app.
 
-🔗 **Live Demo:** https://username-mo.github.io/nashu-calculator/
-> Palitan mo yung link na yan ng totoong link mo!
-
+🔗 **https://nashu-arch.github.io/Nashu-Calculator/
 ---
 
 ### ✨ Features
